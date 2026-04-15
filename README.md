@@ -1,16 +1,18 @@
-## Hi there 👋
+# Quantitative Geneticist | AI & Animal Breeding
 
-<!--
-**KayvanRazi/KayvanRazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a PhD Candidate at **Ferdowsi University of Mashhad** and a Visiting Researcher at **Michigan State University**. I specialize in bridging the gap between classical Quantitative Genetics and **Artificial Intelligence** to improve genomic prediction accuracy.
 
-Here are some ideas to get you started:
+## 🧬 Research Core
+My research focuses on capturing non-additive genetic effects (Epistasis) and understanding "Phantom Additivity" through advanced computational frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Machine Learning & DL:** Expert in architecting **MLP, CNN, AE models** using **Keras** and **PyTorch** specifically for high-dimensional genomic data.
+* **Large-Scale Simulations:** Developed robust pipelines managing **60,000 individuals** and **110,000 SNPs**.
+* **Methodology:** Comparing non-linear ML frameworks with traditional linear mixed models (GBLUP) to maximize the accuracy
+
+## 🛠 Tech Stack
+* **Genetics:** R, PLINK, REML,
+* **Machine Learning:** Python (Keras, TensorFlow, PyTorch), Scikit-learn
+* **Computing:** High-Performance Computing (HPCC), Linux/Bash
+
+---
+📬 **Seeking Post-doctoral opportunities (Fall 2026)** to apply AI/ML in livestock genetic improvement.
